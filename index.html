@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kushagra Srivastava, product manager</title>
+<meta name="claude:search" content="Personal portfolio home page of a product manager who builds AI products. Big bold headline, a short 'now' summary, a brown card with the key result of his latest project, a selected work card, an about section and a brown contact band. Clean white layout with warm brown accents, like a modern PM portfolio.">
+<meta name="description" content="Product manager who builds AI products and measures whether they work. Case study: a diet and training chatbot tested on 88 questions with an AI judge.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;700;800&family=Inter:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html">Kushagra Srivastava</a>
+    <nav class="nav" aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a class="box" href="files/kushagra-srivastava-cv.pdf">CV</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div class="head">
+        <h1>Product manager with a measure-first, then build approach. <span class="h1b">Experience across SaaS, fintech and AI products.</span></h1>
+        <p class="sub">About two and a half years as a Product Analyst and then APM. I find the problem in the data, write down what good looks like, and let the numbers decide what to build. Looking for PM and AI PM roles.</p>
+        <div class="btns">
+          <a class="btn solid" href="projects/diet-rag.html">Read the case study</a>
+          <a class="btn" href="#contact">Get in touch</a>
+        </div>
+      </div>
+
+      <div class="fig plain">
+        <div class="in">
+          <p class="what">A diet chatbot that answers only from trusted nutrition documents and cites its source for every answer. Tested on 88 questions, marked by hand and by an AI judge.</p>
+          <p class="go"><a href="projects/diet-rag.html">Read the case study</a></p>
+        </div>
+      </div>
+
+      <div class="short">
+        <h2>Now: my latest case study</h2>
+        <dl class="sv">
+          <dt>What it is</dt><dd>A diet and training chatbot that answers only from 73 coaching documents, cites every claim, and says plainly when it can't answer.</dd>
+          <dt>What I did</dt><dd>Wrote the product rules, built the bot, used it for 7 sessions, then built an 88-question test set and an AI judge.</dd>
+          <dt>What I found</dt><dd>The answers are mostly right but keep talking. The extra words are about 30% of what each answer costs.</dd>
+          <dt>Next</dt><dd>Trim the extra facts, and count it done only when measured answer length falls.</dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="work">
+    <div class="wrap">
+      <h2>Projects</h2>
+      <p class="lead">Each one with its result and every artifact behind it.</p>
+      <div class="cards" id="project-list"></div>
+      <noscript><p><a href="projects/diet-rag.html">A diet chatbot that answers only from its documents</a></p></noscript>
+    </div>
+  </section>
+
+  <section class="sec" id="about">
+    <div class="wrap read">
+      <h2>About</h2>
+      <p>I spent about two and a half years as a Product Analyst and then an Associate Product Manager in SaaS and fintech. From December 2023 to September 2026 I prepared full time for India's civil services exam. I studied Indian polity, economy, governance and sociology in depth. Since September 2026 I've been building AI products on my own, starting with the chatbot above.</p>
+      <p>How I work: write down what "good" means before building, measure it on real questions, and don't build what the numbers say won't help. On my chatbot, that ruled out a re-ranker and score-based refusals before any code was written.</p>
+      <p>Earlier, I co-started Nerd For Tech, a Medium publication that grew to more than 4,500 writers and 12,000 daily visitors.</p>
+    </div>
+  </section>
+</main>
+
+<section class="cta" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Hiring for an AI product role?</h2>
+      <p>Email <a href="mailto:kushagrathebest@gmail.com" style="color:inherit">kushagrathebest@gmail.com</a>. I read every message.</p>
+    </div>
+    <div class="btns">
+      <a class="btn solid" href="https://www.linkedin.com/in/mekushagra/">LinkedIn</a>
+      <a class="btn" href="files/kushagra-srivastava-cv.pdf">Download CV</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <a href="index.html" style="font-weight:700;text-decoration:none">Kushagra Srivastava</a>
+    <nav aria-label="Elsewhere">
+      <a href="https://www.linkedin.com/in/mekushagra/">LinkedIn</a>
+      <a href="https://github.com/director007">GitHub</a>
+      <a href="mailto:kushagrathebest@gmail.com">Email</a>
+      <a href="files/kushagra-srivastava-cv.pdf">CV</a>
+    </nav>
+    <span class="soft">Visits are counted without cookies.</span>
+  </div>
+</footer>
+<script src="projects.js"></script>
+<script>
+{
+  const esc = v => String(v ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  const card = p => `
+    <article class="score">
+      <div class="hd"><span>${esc(p.status)}</span>${p.figure ? `<b>${esc(p.figure)}</b>` : ""}</div>
+      <div class="bd">
+        <h3><a href="${esc(p.page)}">${esc(p.title)}</a></h3>
+        <p>${esc(p.summary)}</p>
+        ${p.figure && p.figureNote ? `<p class="note">${esc(p.figure)} ${esc(p.figureNote)}</p>` : ""}
+        ${(p.tags || []).length ? `<ul class="tags">${p.tags.map(t => `<li>${esc(t)}</li>`).join("")}</ul>` : ""}
+      </div>
+    </article>`;
+  const list = document.getElementById("project-list");
+  if (list && Array.isArray(window.PROJECTS)) list.innerHTML = window.PROJECTS.map(card).join("");
+}
+</script>
+<!-- GoatCounter visit counting (no cookies). Same line on every page. -->
+<script data-goatcounter="https://kushagra1608.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

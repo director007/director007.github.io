@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<!--
+  PROJECT PAGE TEMPLATE
+  1. Copy this file in the same "projects" folder and rename it, for example revision-tool.html.
+  2. Replace every line marked CHANGE. Delete any section you don't need.
+  3. Add the project to projects.js (see ADDING-A-PROJECT.md).
+  Keep the ../ in front of style.css and index.html.
+-->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PROJECT NAME case study, Kushagra Srivastava</title> <!-- CHANGE -->
+<meta name="description" content="One sentence on the project and its main result."> <!-- CHANGE -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;700;800&family=Inter:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html">Kushagra Srivastava</a>
+    <nav class="nav" aria-label="Main">
+      <a href="../index.html#work">Work</a>
+      <a href="../index.html#about">About</a>
+      <a href="#contact">Contact</a>
+      <a class="box" href="../files/kushagra-srivastava-cv.pdf">CV</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div class="head">
+        <a class="crumb" href="../index.html#work">Work</a>
+        <h1>Project title in plain words</h1> <!-- CHANGE -->
+        <p class="sub">One line: what it is, how big, when.</p> <!-- CHANGE -->
+        <p class="chip">Status, for example: Live since Jan 2027</p> <!-- CHANGE -->
+      </div>
+
+      <!-- The one number that matters. Delete this block if there isn't one yet. -->
+      <div class="fig">
+        <div class="in">
+          <div class="num">40 <small>%</small></div> <!-- CHANGE -->
+          <p class="what">What the number means, in one sentence.</p> <!-- CHANGE -->
+        </div>
+        <p class="cap">Where the number comes from, and when it was measured.</p> <!-- CHANGE -->
+      </div>
+
+      <div class="short">
+        <h2>The short version</h2>
+        <dl class="sv">
+          <dt>What it is</dt><dd>CHANGE</dd>
+          <dt>Who for</dt><dd>CHANGE</dd>
+          <dt>What I did</dt><dd>CHANGE</dd>
+          <dt>What I found</dt><dd>CHANGE</dd>
+          <dt>What's next</dt><dd>CHANGE</dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <div class="band">
+    <div class="wrap">
+      <p class="t">The long read</p>
+      <p class="s">The short version ends here.</p>
+      <nav class="pills" aria-label="Sections">
+        <a href="#artifacts">Artifacts</a>
+        <a href="#story">What happened</a>
+        <a href="#limits">What it does not show</a>
+      </nav>
+    </div>
+  </div>
+
+  <!-- ARTIFACTS: one <li> per artifact. Copy a line to add one, delete a line to remove one.
+       The small label (span class="k") can say anything: Demo video, PRD, Evals, Teardown, Code, Survey... -->
+  <section class="sec" id="artifacts">
+    <div class="wrap">
+      <h2>Artifacts</h2>
+      <p class="lead">Everything this project produced, in one place.</p>
+      <ul class="art">
+        <li><a href="https://youtu.be/VIDEO-ID"><span class="k">Demo video</span><b>Watch the demo</b><span>One line on what it shows</span></a></li>
+        <li><a href="#story"><span class="k">PRD</span><b>PRD on a page</b><span>One line on what's in it</span></a></li>
+        <li><a href="https://github.com/director007/REPO"><span class="k">Code</span><b>Repo on GitHub</b><span>One line on what's in it</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Optional video. Put the YouTube video ID in both places, or delete the section.
+  <section class="sec" id="demo">
+    <div class="wrap">
+      <h2>Demo</h2>
+      <div class="video">
+        <iframe src="https://www.youtube-nocookie.com/embed/VIDEO-ID?rel=0" title="Demo" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      </div>
+      <p class="note"><a href="https://youtu.be/VIDEO-ID">Watch on YouTube instead</a></p>
+    </div>
+  </section>
+  -->
+
+  <section class="sec" id="story">
+    <div class="wrap">
+      <h2>What happened</h2> <!-- CHANGE -->
+      <p class="lead">One line that sums up this section.</p> <!-- CHANGE -->
+      <!-- Cards: copy a <div class="card"> to add one. -->
+      <div class="cards">
+        <div class="card"><h3>Point one</h3><p>Two or three sentences.</p></div>
+        <div class="card"><h3>Point two</h3><p>Two or three sentences.</p></div>
+      </div>
+      <!-- Number cards, for decisions: brown top with a label and a number.
+      <div class="cards" style="margin-top:18px">
+        <article class="score"><div class="hd"><span>Not built</span><b>+0.06</b></div><div class="bd"><h3>The decision</h3><p>Why, with the number.</p></div></article>
+      </div>
+      -->
+    </div>
+  </section>
+
+  <section class="sec" id="limits">
+    <div class="wrap">
+      <h2>What it does not show</h2>
+      <p class="lead">The honest edges.</p>
+      <div class="cards">
+        <div class="card"><p><b>Limit one.</b> One sentence.</p></div>
+        <div class="card"><p><b>Limit two.</b> One sentence.</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<section class="cta" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Hiring for an AI product role?</h2>
+      <p>Email <a href="mailto:kushagrathebest@gmail.com" style="color:inherit">kushagrathebest@gmail.com</a>. I read every message.</p>
+    </div>
+    <div class="btns">
+      <a class="btn solid" href="https://www.linkedin.com/in/mekushagra/">LinkedIn</a>
+      <a class="btn" href="../files/kushagra-srivastava-cv.pdf">Download CV</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <a href="../index.html" style="font-weight:700;text-decoration:none">Kushagra Srivastava</a>
+    <nav aria-label="Elsewhere">
+      <a href="https://www.linkedin.com/in/mekushagra/">LinkedIn</a>
+      <a href="https://github.com/director007">GitHub</a>
+      <a href="mailto:kushagrathebest@gmail.com">Email</a>
+      <a href="../files/kushagra-srivastava-cv.pdf">CV</a>
+    </nav>
+    <span class="soft">Visits are counted without cookies.</span>
+  </div>
+</footer>
+<!-- GoatCounter visit counting (no cookies). Keep this line. -->
+<script data-goatcounter="https://kushagra1608.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
